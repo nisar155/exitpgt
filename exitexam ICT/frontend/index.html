@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Simple Site</title>
+	<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+	<header class="site-header">
+		<div class="container">
+			<a class="brand" href="#">MyWebsite</a>
+			<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+			<nav id="mainNav" class="nav">
+				<ul>
+					<li><a href="#features">Features</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container">
+				<h1>Fast, Simple, Responsive</h1>
+				<p>A minimal starter site you can extend.</p>
+				<a class="btn" href="#features">Learn more</a>
+			</div>
+		</section>
+
+		<section id="features" class="container features">
+			<div class="feature">
+				<h3>Responsive</h3>
+				<p>Layouts that adapt to any screen.</p>
+			</div>
+			<div class="feature">
+				<h3>Lightweight</h3>
+				<p>Small CSS and JS for fast load times.</p>
+			</div>
+			<div class="feature">
+				<h3>Customizable</h3>
+				<p>Easy to modify and extend.</p>
+			</div>
+		</section>
+
+		<section id="about" class="container about">
+			<h2>About</h2>
+			<p>This is a simple demonstration website scaffold.</p>
+		</section>
+
+		<section id="contact" class="container contact">
+			<h2>Contact</h2>
+			<form id="contactForm">
+				<label>
+					Name
+					<input type="text" name="name" required />
+				</label>
+				<label>
+					Email
+					<input type="email" name="email" required />
+				</label>
+				<label>
+					Message
+					<textarea name="message" rows="4"></textarea>
+				</label>
+				<button type="submit" class="btn">Send</button>
+			</form>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>&copy; <span id="year"></span> MyWebsite</p>
+		</div>
+	</footer>
+
+	<script src="js/main.js"
+		onerror="console.error('Failed to load js/main.js — check path c:\\exitexam ICT\\js\\main.js')"
+		onload="console.info('Loaded js/main.js')"
+	></script>
+
+	<script>
+	// runtime diagnostics: logs missing DOM elements and global errors
+	(function () {
+		document.addEventListener('DOMContentLoaded', function () {
+			var ids = ['navToggle', 'mainNav', 'year', 'contactForm'];
+			ids.forEach(function (id) {
+				if (!document.getElementById(id)) {
+					console.warn('Missing element with id:', id);
+				}
+			});
+		});
+
+		window.addEventListener('error', function (e) {
+			console.error('Runtime error:', e.message, 'at', e.filename + ':' + e.lineno);
+		});
+
+		window.addEventListener('unhandledrejection', function (e) {
+			console.error('Unhandled promise rejection:', e.reason);
+		});
+	})();

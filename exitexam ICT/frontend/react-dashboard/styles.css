@@ -1,0 +1,17 @@
+:root{--accent:#2b7cff;--muted:#666}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,Segoe UI,Roboto,Arial;background:#f6f8fb;color:#111;padding:2rem}
+.app{max-width:800px;margin:0 auto;background:#fff;border:1px solid #eee;border-radius:8px;padding:1.25rem}
+.header{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+h1{font-size:1.25rem;color:var(--accent)}
+.controls{display:flex;gap:.5rem;margin-top:1rem}
+input[type="text"]{flex:1;padding:.5rem;border:1px solid #ddd;border-radius:4px}
+.btn{background:var(--accent);color:#fff;padding:.5rem .75rem;border-radius:6px;border:0;cursor:pointer}
+.list{margin-top:1rem;display:flex;flex-direction:column;gap:.5rem}
+.item{display:flex;align-items:center;gap:.75rem;padding:.5rem;border:1px solid #f0f0f0;border-radius:6px}
+.item .text{flex:1}
+.item .text.done{text-decoration:line-through;color:var(--muted)}
+.small{font-size:.9rem;color:var(--muted)}
+.del{background:#ff6b6b;border:0;color:#fff;padding:.35rem .5rem;border-radius:6px;cursor:pointer}
+.empty{padding:1rem;color:var(--muted);text-align:center}
+@media (max-width:600px){body{padding:1rem}}
